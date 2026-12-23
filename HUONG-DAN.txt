@@ -1,0 +1,12 @@
+CÀI "QUÉT TÀI LIỆU" THÀNH ỨNG DỤNG (qua GitHub Pages, miễn phí)
+
+1. Vào github.com, tạo kho mới (New repository), ví dụ: quet-tai-lieu. Chọn Public.
+2. Bấm "uploading an existing file", chọn tất cả file trong thư mục này rồi bấm Commit changes.
+   Các file phải nằm ngay ở thư mục gốc của kho, không nằm trong thư mục con.
+3. Vào Settings > Pages. Mục Branch chọn main, thư mục / (root), bấm Save.
+4. Đợi 1-2 phút. Địa chỉ có dạng: https://TEN-TAI-KHOAN.github.io/quet-tai-lieu/
+5. Android: mở địa chỉ bằng Chrome, bấm "Cài app".
+   iPhone: mở bằng Safari, bấm Chia sẻ > Thêm vào MH chính.
+
+Trang này ai có địa chỉ cũng mở được, nhưng ảnh anh quét chỉ nằm trên máy của anh.
+Sau lần mở đầu tiên, ứng dụng chạy được khi không có mạng.
